@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e3a5f"/>
+      <stop offset="1" stop-color="#2c5282"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg5)"/>
+  <path d="M0 460 Q200 400 400 460 T800 460 T1200 460 L1200 800 L0 800 Z" fill="#5c4a3a"/>
+  <g transform="translate(300,380)">
+    <circle cx="0" cy="-50" r="22" fill="#f4c542"/>
+    <path d="M-10 -44 L10 -44 L14 -28 L-14 -28 Z" fill="#2c5282"/>
+    <rect x="-18" y="-28" width="36" height="60" rx="6" fill="#e8590c"/>
+    <rect x="-18" y="-28" width="36" height="12" fill="#f4c542"/>
+    <rect x="-14" y="32" width="28" height="26" rx="4" fill="#1e3a5f"/>
+  </g>
+  <g transform="translate(500,360)">
+    <circle cx="0" cy="-50" r="20" fill="#f4c542"/>
+    <rect x="-16" y="-30" width="32" height="56" rx="6" fill="#e8590c"/>
+    <rect x="-16" y="-30" width="32" height="10" fill="#f4c542"/>
+    <rect x="-12" y="26" width="24" height="24" rx="4" fill="#1e3a5f"/>
+  </g>
+  <g transform="translate(700,370)">
+    <circle cx="0" cy="-48" r="21" fill="#f4c542"/>
+    <rect x="-17" y="-27" width="34" height="58" rx="6" fill="#e8590c"/>
+    <rect x="-17" y="-27" width="34" height="11" fill="#f4c542"/>
+    <rect x="-13" y="31" width="26" height="25" rx="4" fill="#1e3a5f"/>
+  </g>
+  <g transform="translate(900,390)">
+    <circle cx="0" cy="-46" r="20" fill="#f4c542"/>
+    <rect x="-16" y="-26" width="32" height="54" rx="6" fill="#e8590c"/>
+    <rect x="-16" y="-26" width="32" height="10" fill="#f4c542"/>
+    <rect x="-12" y="28" width="24" height="24" rx="4" fill="#1e3a5f"/>
+  </g>
+  <g transform="translate(600,180)">
+    <circle r="78" fill="#ffffff" opacity="0.12"/>
+    <path d="M-26 -28 L26 -28 L26 -10 L-26 -10 Z" fill="#fff" opacity="0.9"/>
+    <path d="M-22 -4 L22 -4 L16 28 L-16 28 Z" fill="#fff" opacity="0.9"/>
+    <rect x="-6" y="-4" width="12" height="32" fill="#2c5282"/>
+  </g>
+  <text x="600" y="700" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#fff" opacity="0.9">Construction Team</text>
+  <text x="600" y="745" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#fff" opacity="0.65">Replace with your team photo</text>
+</svg>

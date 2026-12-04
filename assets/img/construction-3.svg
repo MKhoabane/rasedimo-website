@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7b4b2a"/>
+      <stop offset="1" stop-color="#4a2f1a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg3)"/>
+  <g opacity="0.5">
+    <circle cx="200" cy="200" r="30" fill="#8b6f47"/>
+    <circle cx="320" cy="280" r="24" fill="#6b5537"/>
+    <circle cx="500" cy="180" r="34" fill="#8b6f47"/>
+    <circle cx="680" cy="260" r="26" fill="#6b5537"/>
+    <circle cx="860" cy="200" r="30" fill="#8b6f47"/>
+    <circle cx="1000" cy="300" r="22" fill="#6b5537"/>
+    <circle cx="400" cy="380" r="28" fill="#8b6f47"/>
+    <circle cx="620" cy="420" r="24" fill="#6b5537"/>
+    <circle cx="820" cy="400" r="30" fill="#8b6f47"/>
+  </g>
+  <g transform="translate(400,500)">
+    <circle cx="0" cy="-60" r="26" fill="#f4c542"/>
+    <rect x="-22" y="-34" width="44" height="70" rx="8" fill="#e8590c"/>
+    <rect x="-50" y="-30" width="28" height="50" rx="6" fill="#e8590c"/>
+    <rect x="22" y="-30" width="28" height="50" rx="6" fill="#e8590c"/>
+    <rect x="-14" y="36" width="28" height="40" rx="6" fill="#1e3a5f"/>
+    <rect x="-14" y="36" width="28" height="8" fill="#f4c542"/>
+  </g>
+  <g transform="translate(780,510)">
+    <circle cx="0" cy="-50" r="22" fill="#f4c542"/>
+    <rect x="-18" y="-28" width="36" height="60" rx="6" fill="#e8590c"/>
+    <rect x="-40" y="-24" width="22" height="44" rx="5" fill="#e8590c"/>
+    <rect x="18" y="-24" width="22" height="44" rx="5" fill="#e8590c"/>
+    <rect x="-12" y="32" width="24" height="36" rx="5" fill="#1e3a5f"/>
+  </g>
+  <g transform="translate(600,160)">
+    <circle r="78" fill="#ffffff" opacity="0.12"/>
+    <path d="M-30 -20 L0 -36 L30 -20 L30 24 L-30 24 Z" fill="#fff" opacity="0.9"/>
+    <path d="M-18 -20 L18 -20 L18 -8 L-18 -8 Z" fill="#7b4b2a"/>
+    <rect x="-12" y="-4" width="24" height="28" rx="2" fill="#7b4b2a"/>
+  </g>
+  <text x="600" y="700" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#fff" opacity="0.9">Grading &amp; Earthworks</text>
+  <text x="600" y="745" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#fff" opacity="0.65">Replace with your project photo</text>
+</svg>

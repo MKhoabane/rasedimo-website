@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="whbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8e8e8"/>
+      <stop offset="1" stop-color="#c0c0c0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#whbg)"/>
+  <path d="M100 320 L600 180 L1100 320 L1100 680 L100 680 Z" fill="#b8c5d6"/>
+  <rect x="160" y="340" width="880" height="340" fill="#d9d9d9"/>
+  <g fill="#f4c542">
+    <rect x="200" y="380" width="120" height="80" rx="4"/>
+    <rect x="340" y="380" width="120" height="80" rx="4"/>
+    <rect x="480" y="380" width="120" height="80" rx="4"/>
+    <rect x="620" y="380" width="120" height="80" rx="4"/>
+    <rect x="760" y="380" width="120" height="80" rx="4"/>
+    <rect x="900" y="380" width="120" height="80" rx="4"/>
+    <rect x="200" y="480" width="120" height="80" rx="4"/>
+    <rect x="340" y="480" width="120" height="80" rx="4"/>
+    <rect x="480" y="480" width="120" height="80" rx="4"/>
+    <rect x="620" y="480" width="120" height="80" rx="4"/>
+    <rect x="760" y="480" width="120" height="80" rx="4"/>
+    <rect x="900" y="480" width="120" height="80" rx="4"/>
+  </g>
+  <g stroke="#888" stroke-width="3">
+    <line x1="200" y1="380" x2="200" y2="560"/>
+    <line x1="340" y1="380" x2="340" y2="560"/>
+    <line x1="480" y1="380" x2="480" y2="560"/>
+    <line x1="620" y1="380" x2="620" y2="560"/>
+    <line x1="760" y1="380" x2="760" y2="560"/>
+    <line x1="900" y1="380" x2="900" y2="560"/>
+    <line x1="1020" y1="380" x2="1020" y2="560"/>
+  </g>
+  <g transform="translate(600,120)">
+    <circle r="64" fill="#ffffff" opacity="0.2"/>
+    <path d="M-30 -10 L0 -36 L30 -10 L30 26 L-30 26 Z" fill="#fff"/>
+    <rect x="-12" y="-2" width="24" height="28" rx="2" fill="#f4c542"/>
+  </g>
+  <text x="600" y="700" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#2c3e50">Supply Warehouse</text>
+  <text x="600" y="745" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#7f8c8d">Replace with your warehouse photo</text>
+</svg>

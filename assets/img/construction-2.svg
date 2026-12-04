@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#264653"/>
+      <stop offset="1" stop-color="#2a9d8f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <path d="M0 500 Q300 440 600 500 T1200 500 L1200 800 L0 800 Z" fill="#4a3c30" opacity="0.85"/>
+  <rect x="300" y="380" width="600" height="120" rx="10" fill="#d9d9d9"/>
+  <rect x="320" y="400" width="560" height="40" rx="6" fill="#b8c5d6"/>
+  <rect x="320" y="450" width="560" height="40" rx="6" fill="#9aaec4"/>
+  <path d="M280 380 L300 380 L300 500 L280 500 Z" fill="#9aaec4"/>
+  <path d="M900 380 L920 380 L920 500 L900 500 Z" fill="#9aaec4"/>
+  <g fill="#8b7355">
+    <rect x="180" y="460" width="120" height="40" rx="4"/>
+    <rect x="900" y="460" width="120" height="40" rx="4"/>
+  </g>
+  <g transform="translate(600,220)">
+    <circle r="78" fill="#ffffff" opacity="0.12"/>
+    <path d="M-30 -10 L0 -40 L30 -10 L30 30 L-30 30 Z" fill="#fff" opacity="0.9"/>
+    <rect x="-12" y="0" width="24" height="30" rx="2" fill="#2a9d8f"/>
+  </g>
+  <text x="600" y="680" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#fff" opacity="0.9">Stormwater &amp; Culverts</text>
+  <text x="600" y="725" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#fff" opacity="0.65">Replace with your project photo</text>
+</svg>
